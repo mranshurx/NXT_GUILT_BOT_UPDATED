@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+token_cache.json
+accounts.json
+users.json
+devices.json
